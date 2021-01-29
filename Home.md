@@ -32,6 +32,10 @@ Note that if you are using one of the distributions listed above you should foll
 
 - State of Linux on the MacBook Pro https://github.com/Dunedan/mbp-2016-linux
 - Pulseaudio config files for 16,1 Models https://gist.github.com/kevineinarsson/8e5e92664f97508277fefef1b8015fba
+- Using Lurks with the intergrated keyboard whttps://github.com/DimitriDokuchaev/GrubLuksUnlock
+
+*Outdated*
+
 - Arch on 2018 MacBook Pro https://gist.github.com/TRPB/437f663b545d23cc8a2073253c774be3
 - Ubuntu on 2016 MacBook Pro https://gist.github.com/gbrow004/096f845c8fe8d03ef9009fbb87b781a4
 
