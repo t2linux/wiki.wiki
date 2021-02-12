@@ -2,6 +2,20 @@
 
 Welcome to the t2linux wiki!
 
+** THIS IS OUTDATED **
+
+Use https://wiki.t2linux.org/
+
+
+
+
+
+
+
+
+
+
+
 This wiki contains knowledge about running Linux on Macs with the T2 chip.
 A list of those devices can be found [on Apple's website](https://support.apple.com/en-us/HT208862).
 
