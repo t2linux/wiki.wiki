@@ -2,7 +2,7 @@
 
 Welcome to the t2linux wiki!
 
-** THIS IS OUTDATED **
+**THIS IS OUTDATED**
 
 Use https://wiki.t2linux.org/
 
